@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OneFootball Airdrop - Claim OFC Tokens | Get Your FanPass &amp; Rewards</title>
+    <meta name="description" content="Claim your OFC tokens from the OneFootball Airdrop. Get a FanPass, earn rewards, and join the future of football fan engagement on Web3. Claim OFC now!">
+    <meta name="keywords" content="OneFootball, OFC token, OneFootball airdrop, claim OFC, FanPass, OneFootball crypto, OFC airdrop, OneFootball token claim, Web3 football, OFC rewards, OneFootball FanPass, crypto airdrop 2024, OneFootball blockchain, OFC token claim, free crypto airdrop">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="OneFootball Airdrop - Claim OFC Tokens | Get Your FanPass">
+    <meta property="og:description" content="The OneFootball OFC Airdrop is live! Claim your OFC tokens now and get exclusive FanPass rewards.">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Animated background particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            animation: floatParticle linear infinite;
+        }
+
+        @keyframes floatParticle {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+        }
+
+        /* Glowing orbs */
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.15;
+            z-index: 0;
+            animation: orbFloat 8s ease-in-out infinite;
+        }
+
+        .orb-1 {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, #d4ff00, transparent);
+            top: 10%;
+            left: -5%;
+            animation-delay: 0s;
+        }
+
+        .orb-2 {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, #00ff88, transparent);
+            top: 50%;
+            right: -5%;
+            animation-delay: -3s;
+        }
+
+        .orb-3 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, #ff6600, transparent);
+            bottom: 10%;
+            left: 30%;
+            animation-delay: -5s;
+        }
+
+        @keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(30px, -30px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            padding: 15px 40px;
+            background: rgba(0, 0, 0, 0.95);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, #d4ff00, #88cc00);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 900;
+            color: #000;
+            box-shadow: 0 0 20px rgba(212, 255, 0, 0.3);
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text span {
+            color: #d4ff00;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #d4ff00;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #d4ff00;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-social {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .nav-social a {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-social a:hover {
+            color: #d4ff00;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn {
+            padding: 10px 24px;
+            background: #d4ff00;
+            color: #000;
+            border: none;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px rgba(212, 255, 0, 0.2);
+        }
+
+        .nav-btn:hover {
+            background: #e8ff55;
+            box-shadow: 0 0 30px rgba(212, 255, 0, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 80px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .countdown-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 28px;
+            border: 2px solid rgba(212, 255, 0, 0.4);
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #d4ff00;
+            margin-bottom: 30px;
+            animation: pulseBorder 2s ease-in-out infinite;
+            backdrop-filter: blur(10px);
+            background: rgba(212, 255, 0, 0.05);
+        }
+
+        @keyframes pulseBorder {
+            0%, 100% { border-color: rgba(212, 255, 0, 0.4); box-shadow: 0 0 20px rgba(212, 255, 0, 0.1); }
+            50% { border-color: rgba(212, 255, 0, 0.8); box-shadow: 0 0 40px rgba(212, 255, 0, 0.2); }
+        }
+
+        .countdown-dot {
+            width: 8px;
+            height: 8px;
+            background: #d4ff00;
+            border-radius: 50%;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        .countdown-timer {
+            font-family: 'Inter', monospace;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 80px);
+            font-weight: 900;
+            line-height: 1.05;
+            margin-bottom: 10px;
+            letter-spacing: -2px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, #d4ff00, #88ff00, #d4ff00);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 3s ease-in-out infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .hero-subtitle {
+            font-size: clamp(18px, 2.5vw, 26px);
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            font-weight: 400;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero-desc {
+            max-width: 650px;
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 50px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Main CTA Button */
+        .claim-section {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 50px 60px;
+            text-align: center;
+            backdrop-filter: blur(20px);
+            animation: fadeInUp 1s ease-out 0.6s both;
+            position: relative;
+            overflow: hidden;
+            max-width: 550px;
+            width: 100%;
+        }
+
+        .claim-section::before {
+            content: '';
+            position: absolute;
+            top: -1px;
+            left: 30%;
+            right: 30%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4ff00, transparent);
+        }
+
+        .claim-section h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .claim-section p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .claim-btn {
+            display: inline-block;
+            padding: 18px 60px;
+            background: linear-gradient(135deg, #d4ff00, #a8cc00);
+            color: #000;
+            border: none;
+            border-radius: 16px;
+            font-size: 18px;
+            font-weight: 800;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.5px;
+            box-shadow: 0 0 40px rgba(212, 255, 0, 0.3), 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .claim-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .claim-btn:hover::before {
+            left: 100%;
+        }
+
+        .claim-btn:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 0 60px rgba(212, 255, 0, 0.5), 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .claim-btn:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        /* Pulse ring effect */
+        .claim-btn-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .pulse-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border: 2px solid rgba(212, 255, 0, 0.3);
+            border-radius: 16px;
+            transform: translate(-50%, -50%);
+            animation: pulseRing 2s ease-out infinite;
+        }
+
+        .pulse-ring:nth-child(2) {
+            animation-delay: 0.7s;
+        }
+
+        @keyframes pulseRing {
+            0% { width: 100%; height: 100%; opacity: 1; }
+            100% { width: 140%; height: 180%; opacity: 0; }
+        }
+
+        /* Stats Section */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+            animation: fadeInUp 1s ease-out 0.8s both;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: #d4ff00;
+            letter-spacing: -1px;
+        }
+
+        .stat-label {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        /* Section Styles */
+        section {
+            position: relative;
+            z-index: 1;
+            padding: 100px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-badge {
+            display: inline-flex;
+            padding: 6px 16px;
+            background: rgba(212, 255, 0, 0.1);
+            border: 1px solid rgba(212, 255, 0, 0.2);
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #d4ff00;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: clamp(32px, 4vw, 48px);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .section-desc {
+            font-size: 17px;
+            color: rgba(255, 255, 255, 0.5);
+            max-width: 700px;
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 60px;
+        }
+
+        .about-content .section-desc {
+            margin-bottom: 20px;
+        }
+
+        .about-features {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .about-feature-icon {
+            width: 30px;
+            height: 30px;
+            background: rgba(212, 255, 0, 0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d4ff00;
+            flex-shrink: 0;
+            font-size: 14px;
+        }
+
+        .about-visual {
+            position: relative;
+        }
+
+        .about-card {
+            background: linear-gradient(135deg, rgba(212, 255, 0, 0.08), rgba(136, 204, 0, 0.03));
+            border: 1px solid rgba(212, 255, 0, 0.15);
+            border-radius: 24px;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(212, 255, 0, 0.1), transparent);
+            border-radius: 50%;
+        }
+
+        .token-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #d4ff00, #88cc00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 900;
+            color: #000;
+            margin: 0 auto 25px;
+            box-shadow: 0 0 50px rgba(212, 255, 0, 0.3);
+            animation: rotateToken 10s linear infinite;
+        }
+
+        @keyframes rotateToken {
+            0% { transform: rotateY(0deg); }
+            100% { transform: rotateY(360deg); }
+        }
+
+        .token-name {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .token-type {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .token-details {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .token-detail {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            padding: 15px;
+        }
+
+        .token-detail-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .token-detail-value {
+            font-size: 18px;
+            font-weight: 700;
+            color: #d4ff00;
+            margin-top: 4px;
+        }
+
+        /* How to Claim Section */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .step-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 35px 25px;
+            position: relative;
+            transition: all 0.4s ease;
+            overflow: hidden;
+        }
+
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4ff00, transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .step-card:hover {
+            border-color: rgba(212, 255, 0, 0.2);
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .step-card:hover::before {
+            opacity: 1;
+        }
+
+        .step-number {
+            width: 45px;
+            height: 45px;
+            background: rgba(212, 255, 0, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 800;
+            color: #d4ff00;
+            margin-bottom: 20px;
+        }
+
+        .step-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .step-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.6;
+        }
+
+        /* FanPass Section */
+        .fanpass-section {
+            background: linear-gradient(180deg, transparent, rgba(212, 255, 0, 0.02), transparent);
+        }
+
+        .fanpass-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 60px;
+        }
+
+        .fanpass-visual {
+            position: relative;
+        }
+
+        .fanpass-card-design {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            border: 1px solid rgba(212, 255, 0, 0.2);
+            border-radius: 24px;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .fanpass-card-design::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(from 0deg, transparent, rgba(212, 255, 0, 0.05), transparent, rgba(212, 255, 0, 0.05), transparent);
+            animation: rotateBG 8s linear infinite;
+        }
+
+        @keyframes rotateBG {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .fanpass-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .fanpass-logo {
+            font-size: 20px;
+            font-weight: 800;
+            color: #d4ff00;
+        }
+
+        .fanpass-type {
+            padding: 4px 12px;
+            background: rgba(212, 255, 0, 0.2);
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #d4ff00;
+        }
+
+        .fanpass-body {
+            position: relative;
+            z-index: 1;
+        }
+
+        .fanpass-id {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.3);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .fanpass-name {
+            font-size: 28px;
+            font-weight: 800;
+            margin: 10px 0 30px;
+        }
+
+        .fanpass-stats-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .fanpass-stat {
+            text-align: center;
+        }
+
+        .fanpass-stat-value {
+            font-size: 22px;
+            font-weight: 800;
+            color: #d4ff00;
+        }
+
+        .fanpass-stat-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        .fanpass-content h3 {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .fanpass-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .fanpass-benefit {
+            display: flex;
+            gap: 15px;
+            align-items: start;
+        }
+
+        .benefit-icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(212, 255, 0, 0.08);
+            border: 1px solid rgba(212, 255, 0, 0.15);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .benefit-text h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .benefit-text p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            line-height: 1.5;
+        }
+
+        /* Tokenomics Section */
+        .tokenomics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .tokenomics-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 35px 30px;
+            transition: all 0.4s ease;
+        }
+
+        .tokenomics-card:hover {
+            border-color: rgba(212, 255, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .tokenomics-icon {
+            font-size: 32px;
+            margin-bottom: 18px;
+        }
+
+        .tokenomics-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .tokenomics-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.6;
+        }
+
+        .tokenomics-value {
+            font-size: 28px;
+            font-weight: 800;
+            color: #d4ff00;
+            margin-top: 15px;
+        }
+
+        /* Eligibility Section */
+        .eligibility-section {
+            background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.01), transparent);
+        }
+
+        .eligibility-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .eligibility-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 30px;
+            display: flex;
+            gap: 18px;
+            align-items: start;
+            transition: all 0.3s ease;
+        }
+
+        .eligibility-card:hover {
+            border-color: rgba(212, 255, 0, 0.15);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .eligibility-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(212, 255, 0, 0.1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .eligibility-card h3 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .eligibility-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            line-height: 1.6;
+        }
+
+        /* FAQ Section */
+        .faq-list {
+            max-width: 800px;
+            margin: 60px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .faq-question {
+            padding: 22px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            color: #d4ff00;
+        }
+
+        .faq-arrow {
+            font-size: 20px;
+            transition: transform 0.3s ease;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .faq-item.active .faq-arrow {
+            transform: rotate(45deg);
+            color: #d4ff00;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 28px 22px;
+        }
+
+        .faq-answer p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.45);
+            line-height: 1.7;
+        }
+
+        /* SEO Content Section */
+        .seo-section {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .seo-content {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .seo-content h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            margin-top: 60px;
+            letter-spacing: -0.5px;
+        }
+
+        .seo-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .seo-content h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .seo-content p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .seo-content strong {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .seo-content ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .seo-content ul li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.7;
+        }
+
+        .seo-content ul li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #d4ff00;
+            font-weight: 700;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            text-align: center;
+            padding: 120px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 255, 0, 0.06), transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .final-cta h2 {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 900;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            position: relative;
+        }
+
+        .final-cta p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.5);
+            max-width: 550px;
+            margin: 0 auto 40px;
+            position: relative;
+        }
+
+        .final-claim-btn {
+            display: inline-block;
+            padding: 22px 70px;
+            background: linear-gradient(135deg, #d4ff00, #a8cc00);
+            color: #000;
+            border: none;
+            border-radius: 18px;
+            font-size: 20px;
+            font-weight: 800;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            box-shadow: 0 0 60px rgba(212, 255, 0, 0.3), 0 15px 50px rgba(0, 0, 0, 0.3);
+            letter-spacing: 0.5px;
+        }
+
+        .final-claim-btn:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 0 80px rgba(212, 255, 0, 0.5), 0 25px 70px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            position: relative;
+            z-index: 1;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.35);
+            margin-top: 15px;
+            line-height: 1.7;
+        }
+
+        .footer-column h4 {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 18px;
+        }
+
+        .footer-column a {
+            display: block;
+            color: rgba(255, 255, 255, 0.35);
+            text-decoration: none;
+            font-size: 14px;
+            padding: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #d4ff00;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.25);
+        }
+
+        .footer-disclaimer {
+            max-width: 1100px;
+            margin: 30px auto 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.2);
+            line-height: 1.7;
+        }
+
+        /* Scroll animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .about-grid,
+            .fanpass-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .steps-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tokenomics-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                padding: 15px 20px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .nav-social {
+                display: none;
+            }
+
+            .hero {
+                padding: 100px 20px 60px;
+            }
+
+            .claim-section {
+                padding: 35px 25px;
+            }
+
+            .stats {
+                gap: 30px;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tokenomics-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .eligibility-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .fanpass-stats-row {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+
+            section {
+                padding: 70px 20px;
+            }
+        }
+
+        /* Hamburger */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 24px;
+            height: 2px;
+            background: #fff;
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(212, 255, 0, 0.3);
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(212, 255, 0, 0.5);
+        }
+
+        /* Additional SEO text sections styling */
+        .info-banner {
+            background: linear-gradient(135deg, rgba(212, 255, 0, 0.05), rgba(0, 0, 0, 0));
+            border: 1px solid rgba(212, 255, 0, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+
+        .info-banner h3 {
+            color: #d4ff00;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .info-banner p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.7;
+        }
+
+        .highlight-text {
+            color: #d4ff00;
+        }
+
+        /* Divider */
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #d4ff00, transparent);
+            margin: 20px 0 30px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="particles" id="particles"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">
+            <div class="logo-icon">⚽</div>
+            <div class="logo-text">One<span>Football</span></div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">About OFC</a></li>
+            <li><a href="#how-to-claim">How to Claim</a></li>
+            <li><a href="#fanpass">FanPass</a></li>
+            <li><a href="#tokenomics">Tokenomics</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <div class="nav-social">
+                <a href="#" title="Website">🌐</a>
+                <a href="#" title="Discord">💬</a>
+                <a href="#" title="Twitter">𝕏</a>
+            </div>
+            <a href="https://claim.onefootball.fit" class="nav-btn">Connect Wallet</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="countdown-badge">
+            <div class="countdown-dot"></div>
+            <span>CLAIM ENDS IN</span>
+            <span class="countdown-timer" id="countdown">23:59:48:30</span>
+        </div>
+
+        <h1>
+            OneFootball <span class="highlight">OFC Airdrop</span><br>
+            Season 1 is Live!
+        </h1>
+        <p class="hero-subtitle">Claim Your OFC Tokens &amp; Get an Exclusive FanPass</p>
+        <p class="hero-desc">
+            The OneFootball airdrop is officially open. Connect your wallet, check your eligibility, and claim your free OFC tokens. Rewards are distributed to early fans, FanPass holders, and active community members.
+        </p>
+
+        <div class="claim-section">
+            <h2>Connect and Claim</h2>
+            <p>Link your wallet to see what you've earned and claim your OFC tokens.</p>
+            <div class="claim-btn-wrapper">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring"></div>
+                <a href="https://claim.onefootball.fit" class="claim-btn">⚡ Claim OFC</a>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">500M+</div>
+                <div class="stat-label">Total Supply</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">125K+</div>
+                <div class="stat-label">Eligible Wallets</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10%</div>
+                <div class="stat-label">Airdrop Allocation</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">$0.00</div>
+                <div class="stat-label">Claim Fee</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="reveal">
+            <span class="section-badge">About OneFootball &amp; OFC</span>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">What is the OneFootball<br><span class="highlight-text">OFC Token?</span></h2>
+                    <p class="section-desc">
+                        <strong>OneFootball</strong> is one of the world's largest football media platforms, serving over 100 million fans worldwide with live scores, news, and match data. Now, OneFootball is entering the <strong>Web3 space</strong> with the launch of the <strong>OFC token</strong> — a utility and governance token designed to empower football fans.
+                    </p>
+                    <p class="section-desc">
+                        The <strong>OneFootball Club (OFC) token</strong> represents a new era of fan engagement, allowing holders to participate in governance decisions, earn exclusive rewards, access premium content, and unlock unique digital collectibles through the OneFootball ecosystem.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🏆</div>
+                            <span>Governance rights in the OneFootball DAO</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🎁</div>
+                            <span>Exclusive fan rewards &amp; airdrops</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🎫</div>
+                            <span>FanPass NFT access &amp; perks</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">⚡</div>
+                            <span>Built on high-speed blockchain infrastructure</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="token-icon">OFC</div>
+                        <div class="token-name">OFC Token</div>
+                        <div class="token-type">OneFootball Club</div>
+                        <div class="token-details">
+                            <div class="token-detail">
+                                <div class="token-detail-label">Network</div>
+                                <div class="token-detail-value">Multi</div>
+                            </div>
+                            <div class="token-detail">
+                                <div class="token-detail-label">Type</div>
+                                <div class="token-detail-value">Utility</div>
+                            </div>
+                            <div class="token-detail">
+                                <div class="token-detail-label">Season</div>
+                                <div class="token-detail-value">S1</div>
+                            </div>
+                            <div class="token-detail">
+                                <div class="token-detail-label">Status</div>
+                                <div class="token-detail-value">Live ✓</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Claim Section -->
+    <section id="how-to-claim" class="container">
+        <div class="reveal" style="text-align: center;">
+            <span class="section-badge">Step-by-step Guide</span>
+            <h2 class="section-title">How to Claim Your<br><span class="highlight-text">OFC Tokens</span></h2>
+            <p class="section-desc" style="margin: 0 auto;">
+                Follow these simple steps to claim your OneFootball OFC airdrop tokens. The process is fast, free, and secure.
+            </p>
+        </div>
+        <div class="steps-grid reveal">
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <h3>Connect Your Wallet</h3>
+                <p>Use MetaMask, WalletConnect, Coinbase Wallet, or any compatible Web3 wallet to connect to the OneFootball claim portal securely.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <h3>Check Eligibility</h3>
+                <p>The system will automatically check if your wallet qualifies for the OFC airdrop based on your on-chain activity, FanPass ownership, and engagement history.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <h3>Claim OFC Tokens</h3>
+                <p>If eligible, click the "Claim" button to receive your OFC tokens directly to your connected wallet. No gas fees required for the claim transaction.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">04</div>
+                <h3>Hold &amp; Earn More</h3>
+                <p>Keep your OFC tokens and FanPass to earn additional rewards in future seasons. Staking and governance features will be unlocked soon.</p>
+            </div>
+        </div>
+
+        <div class="info-banner reveal" style="margin-top: 50px; text-align: center;">
+            <h3>🔥 Don't Miss the Deadline!</h3>
+            <p>The <strong>OneFootball OFC airdrop claim period</strong> is limited. Make sure you claim your tokens before the deadline expires. Unclaimed tokens will be redistributed in Season 2.</p>
+            <a href="https://claim.onefootball.fit" class="claim-btn" style="margin-top: 25px; display: inline-block;">Claim OFC Now →</a>
+        </div>
+    </section>
+
+    <!-- FanPass Section -->
+    <section id="fanpass" class="fanpass-section">
+        <div class="container reveal">
+            <span class="section-badge">Exclusive NFT</span>
+            <h2 class="section-title">OneFootball <span class="highlight-text">FanPass</span></h2>
+            <p class="section-desc">Your digital identity in the OneFootball Web3 ecosystem. The FanPass unlocks exclusive rewards, multiplied airdrop allocations, and premium fan experiences.</p>
+
+            <div class="fanpass-grid">
+                <div class="fanpass-visual">
+                    <div class="fanpass-card-design">
+                        <div class="fanpass-header">
+                            <div class="fanpass-logo">⚽ OneFootball</div>
+                            <div class="fanpass-type">SEASON 1</div>
+                        </div>
+                        <div class="fanpass-body">
+                            <div class="fanpass-id">FANPASS #00001</div>
+                            <div class="fanpass-name">FanPass Holder</div>
+                            <div class="fanpass-stats-row">
+                                <div class="fanpass-stat">
+                                    <div class="fanpass-stat-value">2.5x</div>
+                                    <div class="fanpass-stat-label">Multiplier</div>
+                                </div>
+                                <div class="fanpass-stat">
+                                    <div class="fanpass-stat-value">OG</div>
+                                    <div class="fanpass-stat-label">Tier</div>
+                                </div>
+                                <div class="fanpass-stat">
+                                    <div class="fanpass-stat-value">∞</div>
+                                    <div class="fanpass-stat-label">Access</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fanpass-content">
+                    <h3>FANPASS BENEFITS</h3>
+                    <div class="section-title" style="font-size: 28px;">Why You Need a<br>OneFootball FanPass</div>
+                    <div class="fanpass-benefits">
+                        <div class="fanpass-benefit">
+                            <div class="benefit-icon">🎯</div>
+                            <div class="benefit-text">
+                                <h4>Boosted Airdrop Allocation</h4>
+                                <p>FanPass holders receive up to 2.5x more OFC tokens in the airdrop compared to regular participants.</p>
+                            </div>
+                        </div>
+                        <div class="fanpass-benefit">
+                            <div class="benefit-icon">🏟️</div>
+                            <div class="benefit-text">
+                                <h4>Exclusive Match Access</h4>
+                                <p>Unlock premium content, live match experiences, and behind-the-scenes fan events worldwide.</p>
+                            </div>
+                        </div>
+                        <div class="fanpass-benefit">
+                            <div class="benefit-icon">🗳️</div>
+                            <div class="benefit-text">
+                                <h4>Governance Power</h4>
+                                <p>FanPass holders get enhanced voting power in the OneFootball DAO to shape the platform's future.</p>
+                            </div>
+                        </div>
+                        <div class="fanpass-benefit">
+                            <div class="benefit-icon">💎</div>
+                            <div class="benefit-text">
+                                <h4>Future Season Priority</h4>
+                                <p>Guaranteed allocation in all future OFC airdrops and early access to new features and drops.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section id="tokenomics" class="container">
+        <div class="reveal" style="text-align: center;">
+            <span class="section-badge">Token Distribution</span>
+            <h2 class="section-title">OFC <span class="highlight-text">Tokenomics</span></h2>
+            <p class="section-desc" style="margin: 0 auto;">Understanding the OneFootball OFC token distribution and allocation model.</p>
+        </div>
+        <div class="tokenomics-grid reveal">
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">🎁</div>
+                <h3>Community Airdrop</h3>
+                <p>Reserved for community members, early adopters, FanPass holders, and active fans who have engaged with the OneFootball ecosystem.</p>
+                <div class="tokenomics-value">10%</div>
+            </div>
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">🌱</div>
+                <h3>Ecosystem Growth</h3>
+                <p>Allocated for partnerships, integrations, developer grants, and expanding the OneFootball Web3 football ecosystem globally.</p>
+                <div class="tokenomics-value">25%</div>
+            </div>
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">🏦</div>
+                <h3>Treasury Reserve</h3>
+                <p>Held in the DAO treasury for future community proposals, emergency funds, and long-term sustainability of the OFC protocol.</p>
+                <div class="tokenomics-value">15%</div>
+            </div>
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">👥</div>
+                <h3>Team &amp; Advisors</h3>
+                <p>Allocated to the OneFootball team and advisors with a 2-year vesting schedule and 6-month cliff to ensure long-term commitment.</p>
+                <div class="tokenomics-value">20%</div>
+            </div>
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">💧</div>
+                <h3>Liquidity &amp; Exchange</h3>
+                <p>Reserved for DEX and CEX liquidity provisioning to ensure healthy trading conditions and price stability for OFC token.</p>
+                <div class="tokenomics-value">15%</div>
+            </div>
+            <div class="tokenomics-card">
+                <div class="tokenomics-icon">🎮</div>
+                <h3>Fan Rewards Pool</h3>
+                <p>Dedicated to ongoing fan rewards, staking incentives, in-app challenges, and seasonal airdrop campaigns for the community.</p>
+                <div class="tokenomics-value">15%</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eligibility Section -->
+    <section id="eligibility" class="eligibility-section container">
+        <div class="reveal" style="text-align: center;">
+            <span class="section-badge">Who Qualifies?</span>
+            <h2 class="section-title">OFC Airdrop <span class="highlight-text">Eligibility</span></h2>
+            <p class="section-desc" style="margin: 0 auto;">Check if you qualify for the OneFootball OFC token airdrop. Multiple criteria can increase your reward allocation.</p>
+        </div>
+        <div class="eligibility-grid reveal">
+            <div class="eligibility-card">
+                <div class="eligibility-icon">🎫</div>
+                <div>
+                    <h3>FanPass NFT Holders</h3>
+                    <p>If you own a OneFootball FanPass NFT, you are automatically eligible for a boosted OFC airdrop allocation with up to 2.5x multiplier.</p>
+                </div>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">📱</div>
+                <div>
+                    <h3>OneFootball App Users</h3>
+                    <p>Active users of the OneFootball mobile app who have connected their wallet and engaged with football content regularly qualify for rewards.</p>
+                </div>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">🔗</div>
+                <div>
+                    <h3>On-Chain Activity</h3>
+                    <p>Wallets with qualifying on-chain activities — including DeFi interactions, NFT trading, and governance participation — are eligible for the airdrop.</p>
+                </div>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">🤝</div>
+                <div>
+                    <h3>Community Members</h3>
+                    <p>Active participants in the OneFootball Discord, Twitter community, and beta testers who contributed to the platform's growth receive extra rewards.</p>
+                </div>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">⚽</div>
+                <div>
+                    <h3>Football Club Token Holders</h3>
+                    <p>Holders of partner football club fan tokens and related sports crypto assets may qualify for bonus OFC allocations during the claim period.</p>
+                </div>
+            </div>
+            <div class="eligibility-card">
+                <div class="eligibility-icon">🌟</div>
+                <div>
+                    <h3>Early Supporters</h3>
+                    <p>Users who participated in OneFootball early initiatives, testnet activities, or were among the first to register on the platform earn priority access.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;" class="reveal">
+            <a href="https://claim.onefootball.fit" class="claim-btn" style="display: inline-block;">Check My Eligibility →</a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="container">
+        <div class="reveal" style="text-align: center;">
+            <span class="section-badge">Got Questions?</span>
+            <h2 class="section-title">Frequently Asked <span class="highlight-text">Questions</span></h2>
+            <p class="section-desc" style="margin: 0 auto;">Everything you need to know about the OneFootball OFC airdrop, claiming process, and FanPass rewards.</p>
+        </div>
+        <div class="faq-list reveal">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What is the OneFootball OFC Airdrop?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>The OneFootball OFC Airdrop is a token distribution event where eligible users can claim free OFC tokens. This is Season 1 of the airdrop campaign, with 10% of the total OFC token supply (50 million tokens) being distributed to qualifying wallets. The airdrop rewards early fans, FanPass holders, and active community members of the OneFootball ecosystem.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How do I claim my OFC tokens?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>To claim your OFC tokens, visit the official claim portal at claim.onefootball.fit, connect your Web3 wallet (MetaMask, WalletConnect, etc.), and the system will automatically check your eligibility. If eligible, simply click the "Claim" button to receive your tokens. The process is completely free — no gas fees are required for the claim transaction.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What is the OneFootball FanPass?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>The OneFootball FanPass is a digital NFT that serves as your identity within the OneFootball Web3 ecosystem. FanPass holders receive boosted airdrop allocations (up to 2.5x multiplier), exclusive content access, enhanced governance voting power, and priority for all future OneFootball drops and rewards. It's the key to maximizing your benefits in the OneFootball ecosystem.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Is the OFC airdrop free to claim?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, the OneFootball OFC airdrop is completely free to claim. There are no gas fees, hidden charges, or costs associated with the claiming process. You only need an eligible wallet to connect and claim your tokens. Be cautious of any sites asking you to pay — the official claim process is always free.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>When does the claim period end?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>The Season 1 OFC airdrop claim period is time-limited. Check the countdown timer on the claim page for the exact deadline. Any unclaimed OFC tokens after the deadline will be returned to the treasury and may be redistributed in future seasons. We recommend claiming as soon as possible to secure your allocation.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Which wallets are supported?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>The OneFootball OFC claim portal supports all major Web3 wallets including MetaMask, WalletConnect, Coinbase Wallet, Trust Wallet, Phantom, and most EVM-compatible wallets. Simply connect your preferred wallet to check eligibility and claim your tokens.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What can I do with OFC tokens?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>OFC tokens have multiple utilities within the OneFootball ecosystem: participate in DAO governance voting, stake for additional rewards, access premium football content, earn fan rewards, trade on supported exchanges, and unlock exclusive features on the OneFootball platform. More utilities will be announced as the ecosystem expands.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Will there be more OFC airdrops in the future?</span>
+                    <span class="faq-arrow">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes! Season 1 is just the beginning. OneFootball plans multiple seasonal airdrop campaigns to continuously reward active fans and community members. Holding your OFC tokens and FanPass from Season 1 will likely boost your allocation in future seasons. Stay engaged with the OneFootball community for announcements about upcoming drops.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Content Section -->
+    <section class="seo-section container">
+        <div class="seo-content reveal">
+            <h2>Complete Guide to the OneFootball OFC Token Airdrop</h2>
+            <div class="divider"></div>
+            <p>
+                The <strong>OneFootball OFC airdrop</strong> represents one of the most anticipated <strong>crypto airdrop events</strong> in the sports and Web3 space. OneFootball, with over 100 million users worldwide, is bridging the gap between traditional football fandom and blockchain technology through the <strong>OFC token</strong> — a utility and governance token that powers the next generation of fan engagement.
+            </p>
+            <p>
+                This comprehensive guide covers everything you need to know about the <strong>OneFootball airdrop</strong>, how to <strong>claim OFC tokens</strong>, what the <strong>FanPass</strong> is, and how to maximize your rewards in the OneFootball Web3 ecosystem.
+            </p>
+
+            <h3>What is OneFootball?</h3>
+            <p>
+                <strong>OneFootball</strong> is the world's leading football media platform, providing fans with live scores, match highlights, breaking news, transfer updates, and in-depth analysis across all major football leagues worldwide. Founded in Berlin, Germany, OneFootball has grown to serve over <strong>100 million football fans</strong> across 200+ countries, making it one of the most trusted names in football media.
+            </p>
+            <p>
+                With the launch of <strong>OneFootball Labs</strong> and the <strong>OFC token</strong>, OneFootball is now pioneering the intersection of <strong>football and blockchain technology</strong>. The platform aims to decentralize fan engagement, giving supporters direct ownership and participation rights through the OFC token and the FanPass NFT ecosystem.
+            </p>
+
+            <h3>Understanding the OFC Token</h3>
+            <p>
+                The <strong>OFC (OneFootball Club) token</strong> is the native utility and governance token of the OneFootball Web3 ecosystem. Built to serve multiple functions, OFC enables fans to have a real stake in the future of football media and fan experiences. Here's what makes the <strong>OFC token</strong> unique:
+            </p>
+            <ul>
+                <li><strong>Governance:</strong> OFC holders can vote on key platform decisions through the OneFootball DAO, shaping features, partnerships, and content direction</li>
+                <li><strong>Staking Rewards:</strong> Stake your OFC tokens to earn passive rewards and increase your multiplier for future airdrops</li>
+                <li><strong>Premium Access:</strong> Use OFC to unlock exclusive content, live match experiences, and behind-the-scenes footage</li>
+                <li><strong>Fan Rewards:</strong> Earn OFC through in-app engagement, predictions, challenges, and community participation</li>
+                <li><strong>Trading:</strong> OFC will be listed on major decentralized and centralized exchanges for open market trading</li>
+            </ul>
+
+            <h3>How the OneFootball OFC Airdrop Works</h3>
+            <p>
+                The <strong>OneFootball OFC airdrop Season 1</strong> is a token distribution campaign designed to reward early supporters and active community members. A total of <strong>10% of the OFC token supply</strong> (approximately 50 million tokens) is being allocated to eligible wallets through this airdrop campaign.
+            </p>
+            <p>
+                The <strong>OFC airdrop claim process</strong> is straightforward and completely free. Users simply need to connect their Web3 wallet to the official <strong>OneFootball claim portal</strong>, verify their eligibility, and claim their allocated tokens. The entire process takes less than a minute and requires no gas fees from the user's side.
+            </p>
+            <p>
+                <strong>Eligibility for the OneFootball OFC airdrop</strong> is determined by several factors including: ownership of a OneFootball FanPass NFT, active usage of the OneFootball mobile application, on-chain activity metrics, community participation in OneFootball's Discord and social channels, and holding of partner football club tokens.
+            </p>
+
+            <h3>OneFootball FanPass: Your Key to Maximum Rewards</h3>
+            <p>
+                The <strong>OneFootball FanPass</strong> is a digital NFT that serves as your identity and membership card in the OneFootball Web3 ecosystem. FanPass holders enjoy significantly enhanced benefits compared to regular users, making it the most valuable asset for maximizing your <strong>OFC airdrop allocation</strong>.
+            </p>
+            <p>
+                Key benefits of holding a <strong>OneFootball FanPass</strong> include:
+            </p>
+            <ul>
+                <li><strong>2.5x Airdrop Multiplier:</strong> FanPass holders receive up to 2.5 times more OFC tokens in airdrop distributions</li>
+                <li><strong>Priority Access:</strong> Be first in line for all future OneFootball drops, features, and exclusive events</li>
+                <li><strong>Enhanced Governance:</strong> FanPass holders get boosted voting power in the OneFootball DAO</li>
+                <li><strong>Exclusive Community:</strong> Access to private channels, AMAs with football legends, and VIP fan experiences</li>
+                <li><strong>Revenue Sharing:</strong> Potential future revenue sharing from the OneFootball platform for FanPass holders</li>
+            </ul>
+
+            <h3>Step-by-Step: How to Claim OFC Tokens</h3>
+            <p>
+                Follow this detailed guide to <strong>claim your OneFootball OFC tokens</strong>:
+            </p>
+            <ul>
+                <li><strong>Step 1 — Prepare Your Wallet:</strong> Make sure you have a Web3 wallet (MetaMask, WalletConnect, Coinbase Wallet, Trust Wallet) installed and funded with a small amount of ETH for potential future transactions</li>
+                <li><strong>Step 2 — Visit the Claim Portal:</strong> Navigate to the official OneFootball OFC claim portal. Always double-check the URL to ensure you're on the legitimate site</li>
+                <li><strong>Step 3 — Connect Wallet:</strong> Click "Connect Wallet" and approve the connection request in your wallet. The portal only requests read access to verify your eligibility</li>
+                <li><strong>Step 4 — Check Eligibility:</strong> The system automatically scans your wallet against the eligibility criteria and displays your allocation if you qualify</li>
+                <li><strong>Step 5 — Claim Tokens:</strong> Click the "Claim OFC" button and confirm the transaction in your wallet. Your OFC tokens will appear in your wallet within moments</li>
+                <li><strong>Step 6 — Verify Receipt:</strong> Check your wallet balance to confirm the OFC tokens have been received. You can add the OFC token contract to your wallet for visibility</li>
+            </ul>
+
+            <h3>Maximizing Your OFC Airdrop Rewards</h3>
+            <p>
+                Want to <strong>maximize your OneFootball OFC airdrop</strong> allocation? Here are proven strategies to boost your rewards:
+            </p>
+            <ul>
+                <li><strong>Get a FanPass:</strong> The single most impactful way to increase your allocation is to own a OneFootball FanPass NFT for the 2.5x multiplier</li>
+                <li><strong>Be Active On-Chain:</strong> Regular wallet activity, DeFi participation, and NFT trading can increase your eligibility score</li>
+                <li><strong>Engage with the Community:</strong> Join OneFootball's Discord, follow on Twitter/X, and participate in community events for bonus points</li>
+                <li><strong>Use the OneFootball App:</strong> Regular usage of the OneFootball mobile app with a connected wallet demonstrates genuine fan engagement</li>
+                <li><strong>Hold Partner Tokens:</strong> Owning football club fan tokens from OneFootball partners may qualify you for additional bonus allocations</li>
+                <li><strong>Claim Early:</strong> Some airdrops offer early-bird bonuses for users who claim in the first hours or days of the campaign</li>
+            </ul>
+
+            <h3>OneFootball's Web3 Vision for Football</h3>
+            <p>
+                The <strong>OneFootball OFC token</strong> and <strong>FanPass ecosystem</strong> represent a fundamental shift in how football fans interact with their favorite sport. Instead of being passive consumers, OneFootball's Web3 initiative empowers fans to become active participants and stakeholders in the football media ecosystem.
+            </p>
+            <p>
+                By leveraging <strong>blockchain technology</strong>, OneFootball is creating a transparent, decentralized platform where fans have genuine influence over content, features, and the direction of the platform. The <strong>OFC token</strong> serves as the economic backbone of this vision, aligning incentives between the platform and its community of over 100 million fans.
+            </p>
+            <p>
+                The <strong>Season 1 OFC airdrop</strong> is just the beginning of OneFootball's ambitious Web3 roadmap. Future plans include <strong>OFC staking</strong>, a full <strong>governance DAO</strong>, integration with live match experiences, partnership with major football clubs, a <strong>fan prediction marketplace</strong>, and much more.
+            </p>
+
+            <h3>Security Tips for Claiming OFC Tokens</h3>
+            <p>
+                When participating in any <strong>crypto airdrop</strong>, including the <strong>OneFootball OFC airdrop</strong>, security should be your top priority:
+            </p>
+            <ul>
+                <li>Always verify the official claim URL before connecting your wallet</li>
+                <li>Never share your seed phrase or private keys with anyone</li>
+                <li>The official OFC claim is completely free — never pay to claim airdrop tokens</li>
+                <li>Use a hardware wallet for maximum security when claiming large allocations</li>
+                <li>Follow only official OneFootball social media channels for announcements</li>
+                <li>Be wary of DMs or emails claiming to offer bonus OFC tokens</li>
+            </ul>
+
+            <h3>The Future of OFC and OneFootball Web3</h3>
+            <p>
+                Looking ahead, the <strong>OneFootball OFC ecosystem</strong> has an exciting roadmap planned for 2024 and beyond. Upcoming milestones include:
+            </p>
+            <ul>
+                <li><strong>OFC Staking Launch:</strong> Stake your OFC tokens to earn passive rewards and boost your future airdrop multiplier</li>
+                <li><strong>DAO Governance Activation:</strong> Full community governance where OFC holders vote on platform decisions</li>
+                <li><strong>Exchange Listings:</strong> OFC token listings on major centralized and decentralized exchanges</li>
+                <li><strong>Club Partnerships:</strong> Integration with major football clubs for exclusive fan token experiences</li>
+                <li><strong>Season 2 Airdrop:</strong> A new round of OFC distributions with enhanced rewards for Season 1 participants</li>
+                <li><strong>Prediction Markets:</strong> Use OFC tokens in football prediction markets and fan challenges</li>
+                <li><strong>Real-World Events:</strong> FanPass holders gain access to exclusive live match events and meet-and-greets</li>
+            </ul>
+
+            <p>
+                The <strong>OneFootball OFC airdrop</strong> is your gateway into the future of <strong>Web3 football</strong>. Whether you're a die-hard football fan, a crypto enthusiast, or someone looking to explore the intersection of sports and blockchain, claiming your OFC tokens is the first step on an exciting journey. Don't miss this opportunity to be part of the revolution in fan engagement.
+            </p>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="final-cta-bg"></div>
+        <div class="reveal">
+            <h2>Ready to Claim Your<br><span class="highlight-text">OFC Tokens?</span></h2>
+            <p>The Season 1 claim period is live. Connect your wallet and claim your OneFootball OFC airdrop rewards now before the deadline.</p>
+            <a href="https://claim.onefootball.fit" class="final-claim-btn">⚡ Claim OFC Tokens</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo" style="margin-bottom: 5px;">
+                    <div class="logo-icon" style="width: 36px; height: 36px; font-size: 16px; border-radius: 10px;">⚽</div>
+                    <div class="logo-text" style="font-size: 18px;">One<span>Football</span></div>
+                </a>
+                <p>OneFootball is the world's #1 football media platform with over 100 million fans. The OFC token empowers fans through Web3 technology, giving them governance rights, rewards, and a stake in the future of football media.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Airdrop</h4>
+                <a href="https://claim.onefootball.fit">Claim OFC Tokens</a>
+                <a href="#eligibility">Check Eligibility</a>
+                <a href="#how-to-claim">How to Claim</a>
+                <a href="#tokenomics">Tokenomics</a>
+            </div>
+            <div class="footer-column">
+                <h4>Ecosystem</h4>
+                <a href="#fanpass">FanPass NFT</a>
+                <a href="#about">About OFC</a>
+                <a href="#faq">FAQ</a>
+                <a href="#">Documentation</a>
+            </div>
+            <div class="footer-column">
+                <h4>Community</h4>
+                <a href="#">Twitter / X</a>
+                <a href="#">Discord</a>
+                <a href="#">Telegram</a>
+                <a href="#">Medium</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 OneFootball. All rights reserved.</span>
+            <span>OFC Token Airdrop — Season 1</span>
+        </div>
+        <div class="footer-disclaimer">
+            <strong>Disclaimer:</strong> The OneFootball OFC token airdrop is provided as-is. Cryptocurrency tokens are volatile and carry risk. This page is for informational purposes only and does not constitute financial advice. Always do your own research (DYOR) before participating in any crypto airdrop or token claim. Verify all URLs and never share your private keys or seed phrases. OneFootball OFC token, FanPass, and related materials are subject to terms and conditions.
+        </div>
+    </footer>
+
+    <script>
+        // Particle generation
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDuration = (Math.random() * 15 + 10) + 's';
+            particle.style.animationDelay = (Math.random() * 10) + 's';
+            particle.style.width = (Math.random() * 3 + 1) + 'px';
+            particle.style.height = particle.style.width;
+            particlesContainer.appendChild(particle);
+        }
+
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date();
+            const end = new Date();
+            end.setDate(end.getDate() + 23);
+            end.setHours(23, 59, 59);
+
+            const diff = end - now;
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('countdown').textContent =
+                String(days).padStart(2, '0') + ':' +
+                String(hours).padStart(2, '0') + ':' +
+                String(mins).padStart(2, '0') + ':' +
+                String(secs).padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
